@@ -1,3 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 .venv
+.env
+
+# Configuration with secrets
 config.py
 token.json
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

@@ -6,8 +6,10 @@ from sheets import get_sheets_service, write_businesses, get_pending_businesses,
 from email_sender import send_email
 from ai import generate_cold_email
 
-TEST_EMAIL = "1kunalvats9@gmail.com"
-TEST_BIZ_NAME = f"Test Business {int(time.time())}"
+from config import TEST_DEBUG_EMAIL
+
+TEST_EMAIL = TEST_DEBUG_EMAIL
+TEST_BIZ_NAME = f"Webline studios"
 
 def main():
     service = get_sheets_service()
